@@ -1,0 +1,11 @@
+Error: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+Trying env paths: C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\server\.env, C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\server\.env, C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\.env
+MONGO_URI loaded: false
+Error: The `uri` parameter to `openUri()` must be a string, got "undefined". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.
+Trying env paths: C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\server\.env, C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\server\.env, C:\Users\akhil\OneDrive\Desktop\Newspaper_Project\.env
+MONGODB_URI loaded: true
+MongoDB Connected
+Total Articles: 588
+Articles with simplifiedText: 588
+Recent Articles (last 7 days): 588
+Recent AND Processed Articles: 588
